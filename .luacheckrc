@@ -15,5 +15,5 @@ read_globals = {
     "LibStub", "EllesmereUI",
     -- functions
     "UnitClass", "UnitExists", "UnitCanAttack", "UnitIsDead",
-    "InCombatLockdown", "GetTime", "PlaySoundFile",
+    "InCombatLockdown", "GetTime", "PlaySoundFile", "issecretvalue", "UIErrorsFrame",
 }

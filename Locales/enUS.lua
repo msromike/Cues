@@ -64,6 +64,20 @@ L["Play a cue when you enter combat, and optionally another when combat ends."] 
 L["Entering combat"] = true
 L["Leaving combat"] = true
 
+-- Too close
+L["Too close sound"] = true
+L["Enable too close sound"] = true
+L["Play a cue when the game refuses an action because your target is too close (the red \"Target too close\" error). It sounds only on a refused press, never just for standing in melee."] = true
+L["Minimum time between cues, so one press refused twice plays once."] = true
+L["Too close"] = true
+
+-- Error text
+L["Error text size"] = true
+L["Enable error text size"] = true
+L["Make the game's red error text bigger (\"Not yet recovered\", \"Target too close\"). Off puts it back to the game's own size."] = true
+L["Size"] = true
+L["1 is the game's own size."] = true
+
 -- Buffs
 L["Buff reminders"] = true
 L["Enable buff reminders"] = true

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Too close sound: a cue when the game refuses an action because your target is too close
+  (the red "Target too close" error). It plays only on a refused press, with a cooldown so
+  one press refused twice plays once.
+- Error text size: a slider for the size of the game's red error text, 1 to 2, 1.6 by
+  default. Off puts it back to the game's own size.
+
 ## 1.0.0 (2026-10-23)
 
 First public version. WoW Forever only; requires EllesmereUI.

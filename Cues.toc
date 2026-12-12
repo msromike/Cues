@@ -20,5 +20,7 @@ Media.lua
 Core.lua
 Modules\Range.lua
 Modules\Combat.lua
+Modules\TooClose.lua
+Modules\ErrorText.lua
 # Modules\Buffs.lua
 

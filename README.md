@@ -22,6 +22,8 @@ Don't use the green **Code > Download ZIP** button: it names the folder `Cues-ma
 
 - **Range check sound.** A sound when your target comes into your attack range, and another when it leaves. Options: in combat only, a cue at melee range too (off by default, because targets shuffle in and out of melee all the time), and a cooldown between cues.
 - **Combat sound.** A sound when you enter combat, and optionally another when combat ends.
+- **Too close sound.** A sound when the game refuses an action because your target is too close, the red "Target too close" error. It plays only on a press the game refuses, never just for standing in melee.
+- **Error text size.** Makes the game's red error text bigger, from its own size up to double. 1.6 by default.
 
 Each sound is picked from a list with a Play button beside it. The list has every LibSharedMedia sound your addons provide, EllesmereUI's alert sounds, and ten of Cues' own. The General tab picks which volume slider the cues follow: Master, Sound, Music, Ambience or Dialog.
 
