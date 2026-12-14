@@ -7,8 +7,6 @@
 ## X-License: MIT
 ## X-Website: https://github.com/msromike/Cues
 ## Dependencies: EllesmereUI
-# Enhanced Cooldown Manager support switched off (buff reminders need its list):
-# ## OptionalDeps: ForeverEnhancedCooldownManager
 # The quest arrow reads QuestieDB and sets TomTom's arrow: both load first when present.
 ## OptionalDeps: QuestieDB, TomTom
 ## SavedVariables: CuesDB
@@ -18,12 +16,10 @@ embeds.xml
 Locales\enUS.lua
 Sounds.lua
 Media.lua
-# FECMList.lua
 Core.lua
 Modules\Range.lua
 Modules\Combat.lua
 Modules\TooClose.lua
 Modules\ErrorText.lua
 Modules\QuestArrow.lua
-# Modules\Buffs.lua
 

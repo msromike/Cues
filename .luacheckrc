@@ -16,6 +16,8 @@ read_globals = {
     -- functions
     "UnitClass", "UnitExists", "UnitCanAttack", "UnitIsDead",
     "InCombatLockdown", "GetTime", "PlaySoundFile", "issecretvalue", "UIErrorsFrame",
+    -- Core's FitWidth (the text ruler that sizes dropdowns)
+    "CreateFrame", "GameFontNormal",
     -- the quest arrow (Modules\QuestArrow.lua): the mouse, the quest log, the map, QuestieDB and TomTom
     "GetMouseFoci", "GetMouseFocus", "IsAltKeyDown", "IsShiftKeyDown", "IsControlKeyDown",
     "C_Timer", "C_QuestLog", "C_Map", "CreateVector2D", "GetLibQuestieDB", "TomTom",
