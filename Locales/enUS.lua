@@ -78,6 +78,15 @@ L["Make the game's red error text bigger (\"Not yet recovered\", \"Target too cl
 L["Size"] = true
 L["1 is the game's own size."] = true
 
+-- Quest arrow
+L["Quest arrow"] = true
+L["Enable quest arrow"] = true
+L["Alt+right-click a quest in EllesmereUI's quest tracker: TomTom's arrow points at where it goes next. Needs TomTom and QuestieDB (Questie itself can stay off)."] = true
+L["TomTom is not loaded: no arrow."] = true
+L["QuestieDB is not loaded. Enable QuestieDB (Questie itself can stay off)."] = true
+L["QuestieDB refused Cues' contract."] = true
+L["QuestieDB has no place for %s."] = true
+
 -- Buffs
 L["Buff reminders"] = true
 L["Enable buff reminders"] = true

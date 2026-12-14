@@ -9,6 +9,8 @@
 ## Dependencies: EllesmereUI
 # Enhanced Cooldown Manager support switched off (buff reminders need its list):
 # ## OptionalDeps: ForeverEnhancedCooldownManager
+# The quest arrow reads QuestieDB and sets TomTom's arrow: both load first when present.
+## OptionalDeps: QuestieDB, TomTom
 ## SavedVariables: CuesDB
 ## IconTexture: Interface\Icons\INV_Misc_Bell_01
 
@@ -22,5 +24,6 @@ Modules\Range.lua
 Modules\Combat.lua
 Modules\TooClose.lua
 Modules\ErrorText.lua
+Modules\QuestArrow.lua
 # Modules\Buffs.lua
 
